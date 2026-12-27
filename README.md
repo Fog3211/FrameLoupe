@@ -8,9 +8,15 @@ macOS 原生逐帧检视工具：拖入录屏，按真实时间戳铺成帧网�
 - **一键输出**：支持原分辨率复制当前帧到剪贴板（`⌘C`），或将当前网格导出为带帧号与时间戳的 PNG 分帧长图（`⇧⌘E`）
 - **轻量原生**：纯 Swift / SwiftUI 编写，零第三方依赖，支持 **macOS 14+（Apple Silicon）**
 
+![FrameLoupe 主界面：时间轴与分帧网格中一眼定位 #27（00:00.900）的单帧闪烁](docs/app-screenshot.png)
+
+*使用仓库自带的示例视频 [docs/demo-ui-motion.mp4](docs/demo-ui-motion.mp4) 演示——无需播放，在胶片条和帧网格里就能直接看到 `#27 · 00:00.900` 的单帧布局闪烁。*
+
+### 导出分帧长图效果（`⇧⌘E`）
+
 ![FrameLoupe 分帧长图导出示例：捕获 #27（00:00.900）的单帧偏移闪烁](docs/contact-sheet-sample.png)
 
-*上图由 FrameLoupe `⇧⌘E` 直接从仓库自带的示例视频 [docs/demo-ui-motion.mp4](docs/demo-ui-motion.mp4) 导出，一眼定位到 `#27 · 00:00.900` 处的单帧布局闪烁。*
+*上图由 FrameLoupe `⇧⌘E` 直接导出，保留每帧原始比例并附带帧号与毫秒时间戳。*
 
 ## 下载与使用
 
